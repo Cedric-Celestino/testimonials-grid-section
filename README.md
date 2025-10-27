@@ -28,7 +28,7 @@ Users should be able to:
 ### Screenshot
 
 ![Screenshot of Mobile Resolution](./image.png)  
-![Screenshot of Desktop Resolution](./image-1.png)
+![Screenshot of Desktop Resolution](image-2.png)
 
 ### Links
 
